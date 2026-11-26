@@ -9,7 +9,7 @@
 - **Trọng số phát hành (5 Uniform Model Soups kiểm định trên `MOT17-09`):** [`release_ckpts/`](./release_ckpts/) & [`docs/soup_connectivity_report.json`](./docs/soup_connectivity_report.json)
 - **Kiểm thử tự động:** `55 passed, 11 subtests passed` (`pytest -q`)
 
-![T-SCOPE Pipeline Overview](./docs/figures/fig_pipeline_overview.png)
+![T-SCOPE Pipeline Overview](./docs/figures/fig_pipeline_overview_v2.png)
 
 ---
 
